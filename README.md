@@ -1,4 +1,4 @@
-https://personal-portfolio-website-chi-wheat.vercel.app/https://personal-portfolio-website-chi-wheat.vercel.app/
+https://personal-portfolio-website-chi-wheat.vercel.app/
 
 <img width="1919" height="915" alt="Screenshot 2026-05-11 072240" src="https://github.com/user-attachments/assets/20a419d7-30fc-406c-8e42-c6783f834a59" />
 <img width="1919" height="905" alt="Screenshot 2026-05-11 072315" src="https://github.com/user-attachments/assets/666b096f-00d5-43f5-b5b3-0d72e9922eb2" />
