@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jahnavi Bodicherla | CS Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ═══════════════ LOADER ═══════════════ -->
+<div id="loader">
+  <div class="loader-inner">
+    <span class="loader-text">JB</span>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- ═══════════════ CURSOR ═══════════════ -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">JB<span class="dot">.</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#extracurricular">More</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="hero">
+  <!-- Background effects -->
+  <div class="hero-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-text" data-reveal>
+      <p class="hero-greeting">Hello, World <span class="wave">👋</span></p>
+      <h1 class="hero-name">Hi, I'm<br><span class="gradient-text">Jahnavi Bodicherla</span></h1>
+      <p class="hero-role">
+        <span class="static-role">I'm a </span>
+        <span id="typed" class="typed-text"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-bio">Motivated Computer Science undergraduate passionate about software development, backend systems, scalable applications, and modern web technologies.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-code"></i> View Projects</a>
+        <a href="#" class="btn btn-outline" download><i class="fas fa-download"></i> Download Resume</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fas fa-paper-plane"></i> Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/jahnavi-bodicherla" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:jahnavi.bodicherla236@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap" data-reveal>
+      <div class="hero-image-ring"></div>
+      <div class="hero-image-container">
+        <!-- Replace src with your actual image path e.g. "assets/jahnavi.jpg" -->
+        <img src="https://ui-avatars.com/api/?name=Jahnavi+Bodicherla&size=400&background=6C63FF&color=ffffff&bold=true&font-size=0.33" alt="Jahnavi Bodicherla" class="hero-img" id="heroImg" />
+        <div class="image-glow"></div>
+      </div>
+      <div class="float-badge badge-1"><i class="fab fa-java"></i> Java</div>
+      <div class="float-badge badge-2"><i class="fab fa-python"></i> Python</div>
+      <div class="float-badge badge-3"><i class="fas fa-database"></i> SQL</div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-down-arrow" aria-label="Scroll down">
+    <i class="fas fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-tag">Get to Know Me</span>
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text" data-reveal>
+        <p>I'm <strong>Jahnavi Bodicherla</strong>, a Computer Science Engineering student at Malla Reddy Engineering College for Women, Hyderabad. I'm deeply passionate about crafting elegant software solutions that solve real-world problems.</p>
+        <p>My journey in tech is driven by curiosity — whether it's architecting backend systems, building intuitive user interfaces, or exploring how data flows through scalable applications. I thrive at the intersection of logic and creativity.</p>
+        <p>I'm a firm believer in continuous learning, clean code, and meaningful collaboration. When I'm not coding, I'm diving into mythology, singing, or getting lost in a good novel.</p>
+
+        <div class="about-traits">
+          <div class="trait-card" data-reveal>
+            <div class="trait-icon"><i class="fas fa-puzzle-piece"></i></div>
+            <h4>Problem Solving</h4>
+            <p>Breaking complex challenges into elegant, efficient solutions.</p>
+          </div>
+          <div class="trait-card" data-reveal>
+            <div class="trait-icon"><i class="fas fa-users"></i></div>
+            <h4>Teamwork</h4>
+            <p>Collaborative by nature, I thrive in team-driven environments.</p>
+          </div>
+          <div class="trait-card" data-reveal>
+            <div class="trait-icon"><i class="fas fa-seedling"></i></div>
+            <h4>Continuous Learning</h4>
+            <p>Always curious, always growing — tech never stops and neither do I.</p>
+          </div>
+          <div class="trait-card" data-reveal>
+            <div class="trait-icon"><i class="fas fa-lightbulb"></i></div>
+            <h4>Creativity</h4>
+            <p>Blending design thinking with technical execution.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-stats" data-reveal>
+        <div class="stat-card">
+          <div class="stat-number" data-count="5">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="9">0</div>
+          <div class="stat-label">Certifications</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="12">0</div>
+          <div class="stat-label">Technologies Learned</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="8">0</div>
+          <div class="stat-label">CGPA Score (out of 10)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ EDUCATION ═══════════════ -->
+<section id="education" class="section section-alt">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-tag">My Background</span>
+      <h2 class="section-title">Education <span class="gradient-text">Journey</span></h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item" data-reveal>
+        <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+        <div class="timeline-card">
+          <div class="edu-year">2024 – Present</div>
+          <h3>Bachelor of Technology — CSE</h3>
+          <h4>Malla Reddy Engineering College for Women</h4>
+          <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana</p>
+          <div class="edu-score"><span class="score-badge">CGPA: 8.3 / 10</span></div>
+          <p class="edu-desc">Currently pursuing my B.Tech with a focus on full-stack development, data structures, algorithms, and database systems.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-reveal>
+        <div class="timeline-dot"><i class="fas fa-school"></i></div>
+        <div class="timeline-card">
+          <div class="edu-year">2022 – 2024</div>
+          <h3>Intermediate — Telangana State Board</h3>
+          <h4>Sri Chaitanya Junior College</h4>
+          <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana</p>
+          <div class="edu-score"><span class="score-badge">88.8%</span></div>
+          <p class="edu-desc">Completed MPC stream with strong foundation in Mathematics, Physics, and Chemistry.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-reveal>
+        <div class="timeline-dot"><i class="fas fa-book-open"></i></div>
+        <div class="timeline-card">
+          <div class="edu-year">2021 – 2022</div>
+          <h3>Secondary Education — SSC</h3>
+          <h4>Sri Chaitanya School</h4>
+          <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana</p>
+          <div class="edu-score"><span class="score-badge">GPA: 9.5 / 10</span></div>
+          <p class="edu-desc">Completed 10th grade with distinction, building early foundations in logical thinking and academics.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SKILLS ═══════════════ -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-tag">What I Know</span>
+      <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+    </div>
+
+    <div class="skills-filter" data-reveal>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="languages">Languages</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="database">Database</button>
+      <button class="filter-btn" data-filter="concepts">Concepts</button>
+      <button class="filter-btn" data-filter="tools">Tools</button>
+    </div>
+
+    <div class="skills-grid">
+      <!-- Languages -->
+      <div class="skill-card" data-category="languages" data-reveal>
+        <div class="skill-icon"><i class="fab fa-java"></i></div>
+        <h4>Java</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        <span class="skill-pct">85%</span>
+      </div>
+      <div class="skill-card" data-category="languages" data-reveal>
+        <div class="skill-icon"><i class="fab fa-python"></i></div>
+        <h4>Python</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        <span class="skill-pct">80%</span>
+      </div>
+      <div class="skill-card" data-category="languages" data-reveal>
+        <div class="skill-icon"><i class="fas fa-copyright"></i></div>
+        <h4>C</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        <span class="skill-pct">75%</span>
+      </div>
+      <div class="skill-card" data-category="languages" data-reveal>
+        <div class="skill-icon"><i class="fab fa-js"></i></div>
+        <h4>JavaScript</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        <span class="skill-pct">78%</span>
+      </div>
+      <!-- Web -->
+      <div class="skill-card" data-category="web" data-reveal>
+        <div class="skill-icon"><i class="fab fa-html5"></i></div>
+        <h4>HTML</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        <span class="skill-pct">90%</span>
+      </div>
+      <div class="skill-card" data-category="web" data-reveal>
+        <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+        <h4>CSS</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        <span class="skill-pct">88%</span>
+      </div>
+      <!-- Database -->
+      <div class="skill-card" data-category="database" data-reveal>
+        <div class="skill-icon"><i class="fas fa-database"></i></div>
+        <h4>SQL</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        <span class="skill-pct">75%</span>
+      </div>
+      <div class="skill-card" data-category="database" data-reveal>
+        <div class="skill-icon"><i class="fas fa-server"></i></div>
+        <h4>DBMS</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        <span class="skill-pct">70%</span>
+      </div>
+      <!-- Concepts -->
+      <div class="skill-card" data-category="concepts" data-reveal>
+        <div class="skill-icon"><i class="fas fa-object-group"></i></div>
+        <h4>OOP</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        <span class="skill-pct">85%</span>
+      </div>
+      <div class="skill-card" data-category="concepts" data-reveal>
+        <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
+        <h4>Data Structures</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        <span class="skill-pct">80%</span>
+      </div>
+      <div class="skill-card" data-category="concepts" data-reveal>
+        <div class="skill-icon"><i class="fas fa-brain"></i></div>
+        <h4>Problem Solving</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        <span class="skill-pct">82%</span>
+      </div>
+      <!-- Tools -->
+      <div class="skill-card" data-category="tools" data-reveal>
+        <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+        <h4>Git</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        <span class="skill-pct">80%</span>
+      </div>
+      <div class="skill-card" data-category="tools" data-reveal>
+        <div class="skill-icon"><i class="fab fa-github"></i></div>
+        <h4>GitHub</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        <span class="skill-pct">82%</span>
+      </div>
+      <div class="skill-card" data-category="tools" data-reveal>
+        <div class="skill-icon"><i class="fas fa-stream"></i></div>
+        <h4>Streamlit</h4>
+        <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        <span class="skill-pct">70%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+<section id="projects" class="section section-alt">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-tag">What I've Built</span>
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="project-card" data-reveal>
+        <div class="project-overlay">
+          <div class="project-links-overlay">
+            <a href="https://github.com/jahnavi-bodicherla/Mood-Based-Music-Recommender.git" target="_blank" class="ov-link"><i class="fab fa-github"></i></a>
+            <a href="https://mood-based-music-recommender-cgprr8stfraze73zcoaakp.streamlit.app/" target="_blank" class="ov-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-emoji">🎵</div>
+          <h3 class="project-title">Mood Based Music Recommender</h3>
+          <p class="project-desc">Intelligent web app using Python & Streamlit that recommends songs based on emotional state, language, and genre preferences.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Streamlit</span><span>AI/ML</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/jahnavi-bodicherla/Mood-Based-Music-Recommender.git" target="_blank" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+          <a href="https://mood-based-music-recommender-cgprr8stfraze73zcoaakp.streamlit.app/" target="_blank" class="proj-btn proj-btn-live"><i class="fas fa-rocket"></i> Live Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-overlay">
+          <div class="project-links-overlay">
+            <a href="https://github.com/jahnavi-bodicherla/Responsive-Portfolio" target="_blank" class="ov-link"><i class="fab fa-github"></i></a>
+            <a href="https://responsive-portfolio-hazel.vercel.app/" target="_blank" class="ov-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-emoji">🌐</div>
+          <h3 class="project-title">Responsive Portfolio</h3>
+          <p class="project-desc">Designed and developed a fully responsive personal portfolio website using HTML, CSS, and JavaScript.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/jahnavi-bodicherla/Responsive-Portfolio" target="_blank" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+          <a href="https://responsive-portfolio-hazel.vercel.app/" target="_blank" class="proj-btn proj-btn-live"><i class="fas fa-rocket"></i> Live Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-overlay">
+          <div class="project-links-overlay">
+            <a href="https://github.com/jahnavi-bodicherla/To-Do-List.git" target="_blank" class="ov-link"><i class="fab fa-github"></i></a>
+            <a href="https://to-do-list-kappa-gules-43.vercel.app/" target="_blank" class="ov-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-emoji">✅</div>
+          <h3 class="project-title">To Do List</h3>
+          <p class="project-desc">Task management app for creating, updating, and deleting daily tasks with an intuitive, clean user interface.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/jahnavi-bodicherla/To-Do-List.git" target="_blank" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+          <a href="https://to-do-list-kappa-gules-43.vercel.app/" target="_blank" class="proj-btn proj-btn-live"><i class="fas fa-rocket"></i> Live Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-overlay">
+          <div class="project-links-overlay">
+            <a href="https://github.com/jahnavi-bodicherla/Rest-API.git" target="_blank" class="ov-link"><i class="fab fa-github"></i></a>
+            <a href="https://rest-api-nine-lime.vercel.app/" target="_blank" class="ov-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-emoji">⚡</div>
+          <h3 class="project-title">REST API Frontend</h3>
+          <p class="project-desc">Responsive frontend application that fetches and displays dynamic data using a public REST API with clean UI.</p>
+          <div class="project-tags">
+            <span>JavaScript</span><span>REST API</span><span>HTML</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/jahnavi-bodicherla/Rest-API.git" target="_blank" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+          <a href="https://rest-api-nine-lime.vercel.app/" target="_blank" class="proj-btn proj-btn-live"><i class="fas fa-rocket"></i> Live Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-overlay">
+          <div class="project-links-overlay">
+            <a href="https://github.com/jahnavi-bodicherla/Youtube-Clone" target="_blank" class="ov-link"><i class="fab fa-github"></i></a>
+            <a href="https://youtube-clone-bice-six.vercel.app/" target="_blank" class="ov-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-emoji">▶️</div>
+          <h3 class="project-title">YouTube Clone</h3>
+          <p class="project-desc">Responsive YouTube-inspired frontend interface with navigation bar, responsive video grid, and interactive layouts.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/jahnavi-bodicherla/Youtube-Clone" target="_blank" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+          <a href="https://youtube-clone-bice-six.vercel.app/" target="_blank" class="proj-btn proj-btn-live"><i class="fas fa-rocket"></i> Live Demo</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CERTIFICATIONS ═══════════════ -->
+<section id="certifications" class="section">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-tag">Recognized</span>
+      <h2 class="section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+    </div>
+
+    <div class="cert-grid">
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fas fa-network-wired"></i></div><h4>Cisco C Essentials – Level 1</h4><p>Cisco Networking Academy</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fas fa-network-wired"></i></div><h4>Cisco C Essentials – Level 2</h4><p>Cisco Networking Academy</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fas fa-network-wired"></i></div><h4>Cisco C Essentials – Advanced</h4><p>Cisco Networking Academy</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fab fa-python"></i></div><h4>Cisco Python Essentials – Level 1</h4><p>Cisco Networking Academy</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fab fa-python"></i></div><h4>Cisco Python Essentials – Level 2</h4><p>Cisco Networking Academy</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fab fa-js"></i></div><h4>Cisco JavaScript Essentials – Level 1</h4><p>Cisco Networking Academy</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fas fa-chart-bar"></i></div><h4>Cisco Data Analytics</h4><p>Cisco Networking Academy</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fas fa-robot"></i></div><h4>NASSCOM Gen AI Literacy</h4><p>NASSCOM</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fas fa-cloud"></i></div><h4>Oracle DB &amp; Gen AI Fundamentals</h4><p>Oracle</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fab fa-java"></i></div><h4>CodeChef Practice – Java</h4><p>CodeChef</p></div>
+      <div class="cert-card" data-reveal><div class="cert-icon"><i class="fas fa-language"></i></div><h4>Cambridge C1 Advanced</h4><p>Cambridge English</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ EXTRACURRICULAR ═══════════════ -->
+<section id="extracurricular" class="section section-alt">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-tag">Beyond the Code</span>
+      <h2 class="section-title">Hobbies &amp; <span class="gradient-text">Interests</span></h2>
+    </div>
+
+    <div class="extra-grid">
+      <div class="extra-card" data-reveal>
+        <div class="extra-icon">🎵</div>
+        <h3>Singing</h3>
+        <p>Music is my creative escape — I love exploring different genres and expressing emotions through song.</p>
+      </div>
+      <div class="extra-card" data-reveal>
+        <div class="extra-icon">📜</div>
+        <h3>Mythology &amp; Culture</h3>
+        <p>Fascinated by ancient mythology and cultural narratives — they teach timeless wisdom and perspective.</p>
+      </div>
+      <div class="extra-card" data-reveal>
+        <div class="extra-icon">📚</div>
+        <h3>Reading Novels</h3>
+        <p>Avid reader who loves getting lost in compelling stories, building empathy and expanding imagination.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-tag">Let's Connect</span>
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info" data-reveal>
+        <p class="contact-tagline">Have a project, opportunity, or just want to say hello? My inbox is open!</p>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <span class="contact-label">Email</span>
+            <a href="mailto:jahnavi.bodicherla236@gmail.com">jahnavi.bodicherla236@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+918712293554">+91 8712293554</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <span class="contact-label">Location</span>
+            <span>Hyderabad, Telangana, India</span>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <a href="https://github.com/jahnavi-bodicherla" target="_blank" class="csocial-link"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="csocial-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:jahnavi.bodicherla236@gmail.com" class="csocial-link"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" data-reveal>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="John Doe" required />
+          <span class="form-focus-line"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="john@example.com" required />
+          <span class="form-focus-line"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell me about your project or opportunity…" required></textarea>
+          <span class="form-focus-line"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span>Send Message</span>
+          <i class="fas fa-paper-plane"></i>
+        </button>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i> Message sent successfully! I'll be in touch soon.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer id="footer">
+  <div class="container footer-inner">
+    <div class="footer-logo">JB<span class="dot">.</span></div>
+    <p class="footer-copy">© 2025 Jahnavi Bodicherla. Crafted with <span class="heart">♥</span> in Hyderabad.</p>
+    <nav class="footer-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- ═══════════════ SCROLL TO TOP ═══════════════ -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
